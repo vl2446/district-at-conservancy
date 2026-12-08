@@ -71,3 +71,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-b
 .race-budget dd{margin:0;font-weight:700;white-space:nowrap}
 .race-budget dt{color:var(--muted)}
 @media(max-width:650px){.race-funds{grid-template-columns:1fr}}
+
+.race-merch{padding-top:0}
+.race-merch figure{margin-top:1.25rem}
+.race-merch img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
