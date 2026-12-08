@@ -30,13 +30,13 @@ nav a:hover,nav [aria-current]{text-decoration:underline}
 section{padding:clamp(3rem,6vw,5.25rem) 0}
 .section-intro{max-width:45rem;color:var(--muted)}
 .activities,.projects{display:grid;gap:1.25rem;margin-top:1.8rem}
-.activities{grid-template-columns:repeat(3,minmax(0,1fr))}
+.activities{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
 .walk-feature{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center}
-.walk-feature img.walk-photo{height:auto;aspect-ratio:auto;object-fit:contain}
+.activities .walk-feature img.walk-photo{height:auto;aspect-ratio:auto;object-fit:contain}
 .walk-feature h4{margin:1.05rem 0 0;font-size:1rem}
 .walk-feature h4 + p{margin-top:.25rem}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.activities .card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .card .walk-photo{object-position:center 38%}
 .card .box-photo{object-position:center 62%}
 .card-copy{padding:clamp(1.15rem,3vw,1.6rem)}
